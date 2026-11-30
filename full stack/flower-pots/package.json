@@ -1,0 +1,16 @@
+{
+  "name": "flower-pots",
+  "version": "1.0.0",
+  "description": "Full stack app that tells you whether a set of flower pots are full (Node, Postgres, vanilla JS)",
+  "main": "src/index.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "test:unit": "node --test test/logic.test.js test/validation.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "license": "MIT"
+}
