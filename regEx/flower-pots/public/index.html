@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Are the pots full?</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Are the pots full?</h1>
+    <div id="status" role="status" aria-live="polite">Checking the pots…</div>
+    <ul id="pots"></ul>
+
+    <form id="add">
+      <label>Pot name <input name="name" required maxlength="40" placeholder="Rosemary"></label>
+      <label>Capacity (cups) <input name="capacity" type="number" min="0.01" max="1000" step="0.01" value="4" required></label>
+      <button type="submit">Add pot</button>
+    </form>
+    <div id="error" role="alert"></div>
+  </main>
+  <script src="/rules.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

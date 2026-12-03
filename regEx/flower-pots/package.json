@@ -1,0 +1,28 @@
+{
+  "name": "flower-pots",
+  "version": "1.0.0",
+  "description": "Full stack app that tells you whether a set of flower pots are full (Node, Postgres, vanilla JS)",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "test:unit": "node --test test/logic.test.js test/validation.test.js test/rules/*.test.js",
+    "test:rules": "node --test test/rules/*.test.js",
+    "test:rule:name": "node --test test/rules/name.test.js",
+    "test:rule:stacked-marks": "node --test test/rules/stacked-marks.test.js",
+    "test:rule:capacity": "node --test test/rules/capacity.test.js",
+    "test:rule:level": "node --test test/rules/level.test.js",
+    "test:rule:delta": "node --test test/rules/delta.test.js",
+    "test:rule:route-id": "node --test test/rules/route-id.test.js",
+    "test:rule:helpers": "node --test test/rules/helpers.test.js",
+    "test:rule:server-checks": "node --test test/rules/server-checks.test.js",
+    "try": "node scripts/try-regex.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "license": "MIT"
+}
