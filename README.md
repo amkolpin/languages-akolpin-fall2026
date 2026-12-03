@@ -4,6 +4,9 @@ https://claude.ai/share/a5480e58-267f-4589-ae04-949e5988ece9
 Link about OOP
 https://claude.ai/share/be4dc53e-3e75-4b57-b4ad-1844e2f52440
 
+Link about threads 
+https://claude.ai/share/a5480e58-267f-4589-ae04-949e5988ece9
+
 Similarities and differences between C++ and JavaScript's Object Oriented structure
 Both programs model the problem the same way. The differences come from what each language enforces.
 
